@@ -1,0 +1,120 @@
+.outer-div-recipe{
+  display: flex;
+  justify-content: space-around
+}
+
+.parent-div h1 {
+  text-align: center;
+}
+
+.rating-div {
+  display: flex;
+  justify-content: center;
+}
+
+.recipe-list-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+}
+
+.recipe-list {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.recipe-list img {
+  height: 100px;
+  width: 200px;
+}
+.recipe-list span {
+  text-align: center;
+}
+
+.recipe-list button {
+  height: 50px;
+  width: 100px;
+  background-color: rgb(40, 163, 40);
+  color: white;
+  border-radius: 5px;
+  margin: 5px;
+}
+.inner-div span {
+  margin: 5px;
+}
+.outer-cart-div{
+  display: flex;
+  flex-direction: column;
+}
+.cart-list{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap:20px;
+  border-top: 1px solid grey;
+  border-bottom: 1px solid grey;
+  padding: 10px;
+}
+.cart-item{
+  display: flex;
+  margin: 20px;
+  
+}
+.cart-item img{
+  height: 70px;
+  width: 100px;
+  margin: 10px;
+}
+.cart-buttons{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid rgb(83, 168, 242);
+  width:110px;
+  height:50px;
+  
+}
+.cart-buttons span{
+  color: white;
+  text-align: center;
+  position: relative;
+}
+.cart-buttons button{
+  height: 40px;
+  width: 40px;
+  margin: 10px;
+  border-radius: 50%;
+  text-align: center;
+}
+.cart-item-details{
+  display: flex;
+  flex-direction: column;
+}
+.outer-div{
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+  padding: 5px;
+}
+.outer-div h2{
+text-align: center;
+}
+.cart-total{
+  display: grid;
+  grid-template-columns: 2fr 1fr; 
+  gap: 20px;
+}
+.cart-total button{
+  height:70px;
+  width: 650px;
+  background-color: rgb(30, 159, 251);
+}
+.cart-total h3{
+  color:rgb(30, 159, 251);
+}
